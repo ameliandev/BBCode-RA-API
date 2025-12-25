@@ -1,0 +1,23 @@
+{
+  "name": "amelgon/raapi",
+  "type": "phpbb-extension",
+  "description": "BBCode to make request to RetroAchievements API",
+  "version": "1.0.0",
+  "license": "GPL-2.0",
+  "authors": [
+    {
+      "name": "Adrián Melián",
+      "email": "adrianmgdev@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.1",
+    "phpbb/phpbb": ">=3.2.0"
+  },
+  "extra": {
+    "display-name": "RetroAchievements BBCode",
+    "soft-require": {
+      "phpbb/phpbb": ">=3.2.0"
+    }
+  }
+}
