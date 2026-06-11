@@ -1,6 +1,6 @@
 # BBCode-RA-API
 
-A phpBB extension that provides a BBCode to display RetroAchievements user progress and achievements in your forum.
+A phpBB extension that provides a BBCode to display [RetroAchievements](https://retroachievements.org/) user progress and achievements in your forum.
 
 ## Features
 
